@@ -1,16 +1,28 @@
-## Hi there 👋
+# 你好，我是董浩翔 👋
 
-<!--
-**dhx20070623-cyber/dhx20070623-cyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+郑州工程技术学院 · 传媒学院 · 2024级网络与新媒体
 
-Here are some ideas to get you started:
+学院全媒体中心摄影组组长，喜欢用镜头记录校园，也在做短视频和微电影创作。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 我在做的事
+
+- 📷 **摄影与后期**：校园活动拍摄、修图、摄影组人员与拍摄统筹
+- 🎬 **短视频创作**：脚本、分镜、配音、剪辑，从选题到成片
+- 📰 **新媒体策划**：图文推送、数据新闻选题、信息可视化海报
+- 🎞️ **微电影**：校园爱情微电影《撞过春风终见花开》创作中
+
+## 正在开发
+
+- 🛠️ **Campus Photo Kit｜校园影像归档助手**：为高校全媒体中心和摄影社团做的照片整理工具，批量重命名、压缩、加水印、生成联系表，全部在浏览器本地处理。v0.1 开发中。
+
+## 工具箱
+
+摄影 / Photoshop / 视频剪辑 / PPT / AI 图像与视频生成 / 新媒体运营
+
+## 最近在学
+
+- 用 AI 做信息可视化与非遗主题设计
+- 网页与数据新闻表达
+- GitHub 与开源项目维护（刚开始，慢慢来）
+
+> 认真记录，慢慢长大。
